@@ -1,4 +1,4 @@
-[![Md Najmus Shadat — Senior Full-Stack Developer, WordPress Plugin Engineer, Next.js and Node.js](./profile.svg)](#explore-my-work)
+[![Md Najmus Shadat — Senior Full-Stack Developer, WordPress Plugin Engineer, Next.js and Node.js](./portrait.svg)](#explore-my-work)
 
 <p align="center"><a href="https://sheetsyncwoo.com/"><img src="./nav-0.svg" width="24%" alt="SheetSync"></a> <a href="https://profiles.wordpress.org/devnajmus/"><img src="./nav-1.svg" width="24%" alt="WordPress.org"></a> <a href="https://www.linkedin.com/in/devnajmus/"><img src="./nav-2.svg" width="24%" alt="LinkedIn"></a> <a href="#experience"><img src="./nav-3.svg" width="24%" alt="Experience"></a></p>
 
