@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="452" viewBox="0 0 1200 452">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#0c1930"/><stop offset="1" stop-color="#1b3554"/></linearGradient>
+ <linearGradient id="top" x2="1" y2="1"><stop stop-color="#ffc098"/><stop offset="1" stop-color="#ff7255"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#90b6e4" opacity=".35"/></pattern>
+ <path id="plate" d="M-125 6 Q-137 0 -125 -6 L-13 -62 Q0 -68 13 -62 L125 -6 Q137 0 125 6 L13 62 Q0 68 -13 62Z"/>
+</defs>
+<rect width="1200" height="452" fill="url(#bg)" rx="24"/>
+<rect x="704" y="18" width="470" height="318" fill="url(#dots)"/>
+<g transform="translate(938 186)" stroke-linejoin="round">
+ <g stroke="#8cb7e0" opacity=".48" fill="none" stroke-width="1.5">
+ <path d="M-235 -112L225 118M-225 118L235 -112M-204 32L0 134L204 32M-204 -32L0 -134L204 -32" stroke-dasharray="5 7"/>
+ </g>
+ <g class="base" stroke="#72bfff" stroke-width="2"><use href="#plate" y="78" fill="#102844"/><use href="#plate" y="66" fill="#285584"/></g>
+ <g stroke="#b8e5ff" stroke-width="2"><use href="#plate" y="12" fill="#3378ad"/><use href="#plate" fill="#76c6ff"/></g>
+ <g class="lift"><g stroke="#ffd3b9" stroke-width="2"><use href="#plate" y="-54" fill="#cd513d"/><use href="#plate" y="-66" fill="url(#top)"/></g>
+ <path d="M-35 -78L-62 -65L-35 -52M35 -78L62 -65L35 -52M-11 -46L11 -86" stroke="#18273b" stroke-width="9" fill="none" stroke-linecap="round"/>
+ </g><path d="M-134 -65H-188V-22M134 0H192V-48M134 67H176V102" stroke="#9fc7eb" stroke-width="2" fill="none"/>
+ <g class="pulse" fill="#ffa380"><circle cx="-188" cy="-22" r="6"/><circle cx="192" cy="-48" r="6"/><circle cx="176" cy="102" r="6"/></g>
+</g>
+<style>
+@keyframes lift { 50% {transform:translateY(-21px)} }
+@keyframes base { 50% {transform:translateY(16px)} }
+@keyframes pulse { 50% {opacity:.3} }
+@keyframes flow { to {stroke-dashoffset:-128} }
+@keyframes cycle {0%,27% {opacity:1;transform:translateY(0)} 32% {opacity:0;transform:translateY(-9px)} 33%,94% {opacity:0;transform:translateY(9px)} 100% {opacity:1;transform:translateY(0)} }
+.second,.third {opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+.lift {animation:lift 4s ease-in-out infinite}
+.base {animation:base 4s ease-in-out infinite}
+.pulse {animation:pulse 2s ease-in-out infinite}
+.flow {animation:flow 2s linear infinite}
+.first,.second,.third {animation:cycle 12s infinite}
+.second {animation-delay:-8s}
+.third {animation-delay:-4s}
+}
+</style>
+<path d="M60 63H105" stroke="#ffa688" stroke-width="5"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="122" y="70" fill="#ffad90" font-size="21" font-weight="700" letter-spacing="4">DEVNAJMUS</text>
+<text x="55" y="156" font-size="68" font-weight="700" letter-spacing="-2" fill="#fff">Md Najmus Shadat</text>
+<text x="59" y="211" font-size="35" fill="#e1edff">Senior Full-Stack Developer</text>
+<g font-size="31" font-weight="bold" fill="#91d6ff">
+<g class="first"><text x="60" y="279">WordPress Plugin Engineering</text></g>
+<g class="second"><text x="60" y="279">Headless WordPress + Next.js</text></g>
+<g class="third"><text x="60" y="279">Node.js Backend Development</text></g>
+</g>
+<path d="M60 341H1140" stroke="#41607a" stroke-width="2"/>
+<path class="flow" d="M60 341H1140" stroke="#75cffb" stroke-width="2" stroke-dasharray="12 116"/>
+<g font-size="25" fill="#e4efff">
+<text x="60" y="406">5+ years of experience</text>
+<text x="457" y="406">WordPress.org Plugin Author</text>
+<text x="1140" y="406" text-anchor="end">Dhaka, Bangladesh</text>
+</g>
+<g fill="#ffa688"><circle cx="383" cy="397" r="5"/><circle cx="844" cy="397" r="5"/></g>
+</g></svg>
