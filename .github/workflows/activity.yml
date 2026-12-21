@@ -1,0 +1,27 @@
+name: Daily profile activity
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate activity chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node generate.mjs
+      - name: Publish changed chart
+        run: |
+          git add activity-pulse.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile activity chart'
+          git push
