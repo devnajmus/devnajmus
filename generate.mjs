@@ -41,7 +41,7 @@ const bars = [...months].map(([key,count],i)=>{
     ${txt(0,24,12,name,'#526685',500,'middle')}
   </g>`
 }).join('\n')
-writeFileSync('contributions.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="880" height="256" viewBox="0 0 880 256" font-family="Segoe UI,Arial,sans-serif">
+writeFileSync('monthly-activity.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="880" height="256" viewBox="0 0 880 256" font-family="Segoe UI,Arial,sans-serif">
 <title>${total} contributions · ${range}. Current streak ${streak}d. Best streak ${best}d.</title>
 <defs>
   <linearGradient id="paper" x2="1" y2=".4"><stop stop-color="#e4f5ff"/><stop offset=".36" stop-color="#f7faff"/><stop offset="1" stop-color="#f3f1ff"/></linearGradient>

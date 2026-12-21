@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="256" viewBox="0 0 880 256" font-family="Segoe UI,Arial,sans-serif">
+<title>107 contributions · 21 Dec 2025 – 21 Dec 2026. Current streak 1d. Best streak 3d.</title>
+<defs>
+  <linearGradient id="paper" x2="1" y2=".4"><stop stop-color="#e4f5ff"/><stop offset=".36" stop-color="#f7faff"/><stop offset="1" stop-color="#f3f1ff"/></linearGradient>
+  <linearGradient id="blue" x2=".15" y2="1"><stop stop-color="#38c7ef"/><stop offset="1" stop-color="#3462e9"/></linearGradient>
+  <linearGradient id="violet" x2=".15" y2="1"><stop stop-color="#b084ff"/><stop offset="1" stop-color="#5b39db"/></linearGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .bar{animation:rise .75s cubic-bezier(.22,.85,.3,1) backwards}
+  @keyframes rise{from{transform:translateY(12px);opacity:0}to{transform:translateY(0);opacity:1}}
+}
+</style>
+<rect x=".5" y=".5" width="879" height="255" rx="22" fill="url(#paper)" stroke="#d9e3f4"/>
+<path d="M252 30V226" stroke="#d2deef"/>
+<g transform="translate(28 28)" fill="url(#blue)"><rect y="8" width="4" height="8" rx="2"/><rect x="7" y="3" width="4" height="13" rx="2"/><rect x="14" width="4" height="16" rx="2"/></g>
+<text x="56" y="42" font-size="15" fill="#28497b" font-weight="650" text-anchor="start">GitHub activity</text>
+<text x="26" y="113" font-size="68" fill="#173063" font-weight="750" text-anchor="start">107</text>
+<text x="29" y="139" font-size="16" fill="#455f82" font-weight="500" text-anchor="start">contributions</text>
+<text x="29" y="199" font-size="26" fill="#1d5ac5" font-weight="700" text-anchor="start">1d</text>
+<text x="134" y="199" font-size="26" fill="#6841cb" font-weight="700" text-anchor="start">3d</text>
+<text x="29" y="221" font-size="13" fill="#465d7d" font-weight="500" text-anchor="start">Current streak</text>
+<text x="134" y="221" font-size="13" fill="#465d7d" font-weight="500" text-anchor="start">Best streak</text>
+<text x="287" y="41" font-size="15" fill="#24395b" font-weight="650" text-anchor="start">By month</text>
+<text x="849" y="41" font-size="13" fill="#526685" font-weight="500" text-anchor="end">21 Dec 2025 – 21 Dec 2026</text>
+<path d="M286 88H851M286 126H851M286 164H851M286 202H851" stroke="#d9e1ef" stroke-dasharray="3 5"/>
+<g transform="translate(299.46153846153845 202)">
+    <title>2025-12 · 0</title>
+    <g class="bar" style="animation-delay:0ms">
+      <rect x="-12" y="-4" width="24" height="4" rx="2" fill="#d7dfeb"/>
+      <text x="0" y="-13" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">0</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Dec</text>
+  </g>
+<g transform="translate(344.38461538461536 202)">
+    <title>2026-01 · 4</title>
+    <g class="bar" style="animation-delay:65ms">
+      <rect x="-12" y="-19.883720930232556" width="24" height="19.883720930232556" rx="9" fill="url(#blue)"/>
+      <text x="0" y="-28.883720930232556" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">4</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Jan</text>
+  </g>
+<g transform="translate(389.3076923076923 202)">
+    <title>2026-02 · 7</title>
+    <g class="bar" style="animation-delay:130ms">
+      <rect x="-12" y="-28.046511627906977" width="24" height="28.046511627906977" rx="9" fill="url(#blue)"/>
+      <text x="0" y="-37.04651162790698" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">7</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Feb</text>
+  </g>
+<g transform="translate(434.2307692307692 202)">
+    <title>2026-03 · 0</title>
+    <g class="bar" style="animation-delay:195ms">
+      <rect x="-12" y="-4" width="24" height="4" rx="2" fill="#d7dfeb"/>
+      <text x="0" y="-13" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">0</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Mar</text>
+  </g>
+<g transform="translate(479.1538461538462 202)">
+    <title>2026-04 · 3</title>
+    <g class="bar" style="animation-delay:260ms">
+      <rect x="-12" y="-17.162790697674417" width="24" height="17.162790697674417" rx="8.581395348837209" fill="url(#blue)"/>
+      <text x="0" y="-26.162790697674417" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">3</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Apr</text>
+  </g>
+<g transform="translate(524.0769230769231 202)">
+    <title>2026-05 · 3</title>
+    <g class="bar" style="animation-delay:325ms">
+      <rect x="-12" y="-17.162790697674417" width="24" height="17.162790697674417" rx="8.581395348837209" fill="url(#blue)"/>
+      <text x="0" y="-26.162790697674417" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">3</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">May</text>
+  </g>
+<g transform="translate(569 202)">
+    <title>2026-06 · 1</title>
+    <g class="bar" style="animation-delay:390ms">
+      <rect x="-12" y="-11.720930232558139" width="24" height="11.720930232558139" rx="5.8604651162790695" fill="url(#blue)"/>
+      <text x="0" y="-20.72093023255814" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">1</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Jun</text>
+  </g>
+<g transform="translate(613.9230769230769 202)">
+    <title>2026-07 · 43</title>
+    <g class="bar" style="animation-delay:455ms">
+      <rect x="-12" y="-126" width="24" height="126" rx="9" fill="url(#violet)"/>
+      <text x="0" y="-135" font-size="13" fill="#693cda" font-weight="700" text-anchor="middle">43</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Jul</text>
+  </g>
+<g transform="translate(658.8461538461538 202)">
+    <title>2026-08 · 0</title>
+    <g class="bar" style="animation-delay:520ms">
+      <rect x="-12" y="-4" width="24" height="4" rx="2" fill="#d7dfeb"/>
+      <text x="0" y="-13" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">0</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Aug</text>
+  </g>
+<g transform="translate(703.7692307692307 202)">
+    <title>2026-09 · 9</title>
+    <g class="bar" style="animation-delay:585ms">
+      <rect x="-12" y="-33.48837209302326" width="24" height="33.48837209302326" rx="9" fill="url(#blue)"/>
+      <text x="0" y="-42.48837209302326" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">9</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Sep</text>
+  </g>
+<g transform="translate(748.6923076923076 202)">
+    <title>2026-10 · 14</title>
+    <g class="bar" style="animation-delay:650ms">
+      <rect x="-12" y="-47.093023255813954" width="24" height="47.093023255813954" rx="9" fill="url(#blue)"/>
+      <text x="0" y="-56.093023255813954" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">14</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Oct</text>
+  </g>
+<g transform="translate(793.6153846153846 202)">
+    <title>2026-11 · 0</title>
+    <g class="bar" style="animation-delay:715ms">
+      <rect x="-12" y="-4" width="24" height="4" rx="2" fill="#d7dfeb"/>
+      <text x="0" y="-13" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">0</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Nov</text>
+  </g>
+<g transform="translate(838.5384615384615 202)">
+    <title>2026-12 · 23</title>
+    <g class="bar" style="animation-delay:780ms">
+      <rect x="-12" y="-71.58139534883722" width="24" height="71.58139534883722" rx="9" fill="url(#blue)"/>
+      <text x="0" y="-80.58139534883722" font-size="13" fill="#415575" font-weight="700" text-anchor="middle">23</text>
+    </g>
+    <text x="0" y="24" font-size="12" fill="#526685" font-weight="500" text-anchor="middle">Dec</text>
+  </g>
+</svg>
