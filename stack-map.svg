@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" font-family="Arial,Helvetica,sans-serif">
+<title>Md Najmus Shadat | WordPress, Next.js and Node.js</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101425"/><stop offset=".66" stop-color="#191738"/><stop offset="1" stop-color="#0c202d"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#b399ff"/><stop offset="1" stop-color="#65ffe2"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#aba5ff" opacity=".22"/></pattern>
+</defs>
+<style>
+@keyframes run{to{stroke-dashoffset:-200}}
+@keyframes on{0%,28%{opacity:1}33%,95%{opacity:0}100%{opacity:1}}
+@keyframes blink{50%{opacity:.35}}
+.s1,.s2{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:run 3s linear infinite}
+.s0,.s1,.s2{animation:on 12s infinite}
+.s1{animation-delay:-8s}.s2{animation-delay:-4s}
+.core{animation:blink 3s ease-in-out infinite}}
+</style>
+<rect width="1200" height="430" rx="24" fill="url(#bg)"/>
+<rect x="670" y="15" width="510" height="400" fill="url(#dots)"/>
+<path d="M57 63H99" stroke="#6df5dd" stroke-width="5"/>
+<text x="115" y="70" font-size="20" fill="#6df5dd" font-family="monospace" letter-spacing="2">DEVNAJMUS   /   DHAKA, BD</text>
+<text x="51" y="158" font-size="65" fill="#fff" font-weight="bold" letter-spacing="-2">Md Najmus Shadat</text>
+<text x="55" y="215" font-size="36" fill="#e1defa" >Senior Full-Stack Developer</text>
+<g class="s0"><text x="56" y="282" font-size="32" fill="#6df5dd" font-weight="bold">WordPress plugin engineering</text></g><g class="s1"><text x="56" y="282" font-size="32" fill="#6df5dd" font-weight="bold">Headless WordPress + Next.js</text></g><g class="s2"><text x="56" y="282" font-size="32" fill="#6df5dd" font-weight="bold">Node.js backend development</text></g>
+<path d="M56 326H614" stroke="#4e4568"/>
+<text x="56" y="378" font-size="24" fill="#c1afff" font-weight="bold">5+ years</text><text x="178" y="378" font-size="24" fill="#d9daef" >·   WordPress.org Plugin Author</text>
+<g fill="none" stroke-width="3" stroke-linecap="round">
+<path d="M868 180H837Q795 180 795 164" stroke="#49496c"/><path class="trace" d="M868 180H837Q795 180 795 164" pathLength="200" stroke-dasharray="34 166" stroke="#6df5dd" style="animation-delay:-0s" /><path d="M1006 180H1038Q1080 180 1080 164" stroke="#49496c"/><path class="trace" d="M1006 180H1038Q1080 180 1080 164" pathLength="200" stroke-dasharray="34 166" stroke="#c1afff" style="animation-delay:-0.4s" /><path d="M868 214H782" stroke="#49496c"/><path class="trace" d="M868 214H782" pathLength="200" stroke-dasharray="34 166" stroke="#6df5dd" style="animation-delay:-0.8s" /><path d="M1006 214H1093" stroke="#49496c"/><path class="trace" d="M1006 214H1093" pathLength="200" stroke-dasharray="34 166" stroke="#c1afff" style="animation-delay:-1.2000000000000002s" /><path d="M868 248H837Q795 248 795 290" stroke="#49496c"/><path class="trace" d="M868 248H837Q795 248 795 290" pathLength="200" stroke-dasharray="34 166" stroke="#6df5dd" style="animation-delay:-1.6s" /><path d="M1006 248H1038Q1080 248 1080 290" stroke="#49496c"/><path class="trace" d="M1006 248H1038Q1080 248 1080 290" pathLength="200" stroke-dasharray="34 166" stroke="#c1afff" style="animation-delay:-2s" />
+</g>
+<g transform="translate(937 214)">
+<rect class="core" x="-68" y="-68" width="136" height="136" rx="29" fill="#2d2856" stroke="url(#line)" stroke-width="3"/>
+<rect x="-56" y="-56" width="112" height="112" rx="20" fill="#13162c" stroke="#574991"/>
+<path d="M-23 -15L-40 0L-23 15M23 -15L40 0L23 15M8 -26L-8 26" stroke="url(#line)" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(795 88)"><rect x="-40" y="-40" width="80" height="80" rx="19" fill="#191c34" stroke="#48496a" stroke-width="2"/><rect class="s0" x="-40" y="-40" width="80" height="80" rx="19" fill="none" stroke="#6df5dd" stroke-width="2"/><circle r="25" stroke="#8bd6ff" fill="none" stroke-width="2"/><text x="0" y="12" font-size="35" fill="#8bd6ff" text-anchor="middle" font-weight="bold" font-family="Georgia,serif">W</text><text x="0" y="67" font-size="20" fill="#eceafa" text-anchor="middle" font-weight="bold">WordPress</text></g><g transform="translate(1080 88)"><rect x="-40" y="-40" width="80" height="80" rx="19" fill="#191c34" stroke="#48496a" stroke-width="2"/><rect class="s0" x="-40" y="-40" width="80" height="80" rx="19" fill="none" stroke="#6df5dd" stroke-width="2"/><ellipse rx="36" ry="20" fill="#b7baff"/><text x="0" y="7" font-size="24" fill="#161730" text-anchor="middle" font-weight="bold" font-style="italic">php</text><text x="0" y="67" font-size="20" fill="#eceafa" text-anchor="middle" font-weight="bold">PHP</text></g><g transform="translate(740 214)"><rect x="-40" y="-40" width="80" height="80" rx="19" fill="#191c34" stroke="#48496a" stroke-width="2"/><rect class="s1" x="-40" y="-40" width="80" height="80" rx="19" fill="none" stroke="#6df5dd" stroke-width="2"/><ellipse rx="30" ry="11" fill="none" stroke="#61dafb" stroke-width="2.6" transform="rotate(0)"/><ellipse rx="30" ry="11" fill="none" stroke="#61dafb" stroke-width="2.6" transform="rotate(60)"/><ellipse rx="30" ry="11" fill="none" stroke="#61dafb" stroke-width="2.6" transform="rotate(120)"/><circle r="5" fill="#61dafb"/><text x="0" y="67" font-size="20" fill="#eceafa" text-anchor="middle" font-weight="bold">React</text></g><g transform="translate(1135 214)"><rect x="-40" y="-40" width="80" height="80" rx="19" fill="#191c34" stroke="#48496a" stroke-width="2"/><rect class="s1" x="-40" y="-40" width="80" height="80" rx="19" fill="none" stroke="#6df5dd" stroke-width="2"/><circle r="25" fill="#fff"/><path d="M-10 13V-12L15 20M10 -12V5" stroke="#151827" fill="none" stroke-width="4"/><text x="0" y="67" font-size="20" fill="#eceafa" text-anchor="middle" font-weight="bold">Next.js</text></g><g transform="translate(795 340)"><rect x="-40" y="-40" width="80" height="80" rx="19" fill="#191c34" stroke="#48496a" stroke-width="2"/><rect class="s2" x="-40" y="-40" width="80" height="80" rx="19" fill="none" stroke="#6df5dd" stroke-width="2"/><path d="M0 -27L24 -14V14L0 27L-24 14V-14Z" fill="none" stroke="#93e58a" stroke-width="3"/><text x="0" y="7" font-size="20" fill="#93e58a" text-anchor="middle" font-weight="bold">JS</text><text x="0" y="67" font-size="20" fill="#eceafa" text-anchor="middle" font-weight="bold">Node.js</text></g><g transform="translate(1080 340)"><rect x="-40" y="-40" width="80" height="80" rx="19" fill="#191c34" stroke="#48496a" stroke-width="2"/><rect class="s2" x="-40" y="-40" width="80" height="80" rx="19" fill="none" stroke="#6df5dd" stroke-width="2"/><rect x="-23" y="-23" width="46" height="46" rx="5" fill="#397fd2"/><text x="3" y="16" font-size="23" fill="white" text-anchor="middle" font-weight="bold">TS</text><text x="0" y="67" font-size="20" fill="#eceafa" text-anchor="middle" font-weight="bold">TypeScript</text></g>
+</svg>
