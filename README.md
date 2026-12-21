@@ -1,23 +1,47 @@
-[![Md Najmus Shadat — Senior Full-Stack Developer, WordPress Plugin Engineer, Next.js and Node.js](./profile.svg)](#sheetsync-for-woocommerce)
+[![Md Najmus Shadat — Senior Full-Stack Developer, WordPress Plugin Engineer, Next.js and Node.js](./profile.svg)](#explore-my-work)
 
-<p align="center">
-  <a href="https://sheetsyncwoo.com/"><strong>SheetSync ↗</strong></a>　 · 　<a href="https://profiles.wordpress.org/devnajmus/"><strong>WordPress.org ↗</strong></a>　 · 　<a href="https://www.linkedin.com/in/devnajmus/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="#experience"><strong>Experience ↓</strong></a>
-</p>
+<p align="center"><a href="https://sheetsyncwoo.com/"><img src="./nav-0.svg" width="24%" alt="SheetSync"></a> <a href="https://profiles.wordpress.org/devnajmus/"><img src="./nav-1.svg" width="24%" alt="WordPress.org"></a> <a href="https://www.linkedin.com/in/devnajmus/"><img src="./nav-2.svg" width="24%" alt="LinkedIn"></a> <a href="#experience"><img src="./nav-3.svg" width="24%" alt="Experience"></a></p>
 
-I build **WordPress plugins** and **full-stack web apps** in Dhaka, Bangladesh. Most of my work starts with a task someone repeats every day, like updating stock in two places or asking a developer to change a page layout. I build tools that put those tasks in the hands of merchants and editors.
+I’m a **WordPress plugin engineer and full-stack developer** based in Dhaka. I build tools for merchants managing large catalogs and editors publishing content across WordPress and Next.js.
 
-## SheetSync for WooCommerce
+## Explore my work
 
-Merchants can edit prices and inventory in Google Sheets and sync those changes back to WooCommerce. I built the two-way sync engine, including support for variable products, individual variations and custom fields.
+Select a heading to open or close its workflow.
 
-<details>
-<summary><strong>How I handle large catalogs and failed updates</strong></summary>
+<details open>
+<summary><strong>WordPress & WooCommerce</strong> · SheetSync for WooCommerce</summary>
 
-- **Background processing** — A queue splits large catalogs into batches so a single request doesn’t have to process the whole store.
-- **Recovery** — Failed jobs retry automatically. Sync history and error logs help merchants identify records that need attention.
-- **Access** — Google OAuth 2.0 connects the store to the Sheets API. The plugin encrypts stored credentials.
+![SheetSync for WooCommerce diagram](./flow-0.svg)
+
+Merchants can update prices and inventory in Google Sheets and sync changes back to WooCommerce. I built two-way sync for variable products, individual variations and custom fields.
+
+I split large catalogs into background jobs. Failed batches retry automatically, and merchants can use the sync history to trace a failed update. Google OAuth 2.0 connects the store to Sheets, with credentials encrypted in storage.
 
 [Visit SheetSync ↗](https://sheetsyncwoo.com/)
+
+</details>
+
+<details>
+<summary><strong>Next.js & React</strong> · Headless publishing</summary>
+
+![Headless publishing diagram](./flow-1.svg)
+
+I use WordPress as the editing interface and Next.js to render pages. With incremental static regeneration, a published change can reach readers without rebuilding the entire site.
+
+For a different Next.js use case, I built Bazar Dor, a Bangla dashboard where shoppers compare prices across markets in Bangladesh.
+
+[Explore Bazar Dor ↗](https://github.com/devnajmus/bazar-dor)
+
+</details>
+
+<details>
+<summary><strong>Node.js & APIs</strong> · Backend design</summary>
+
+![Backend design diagram](./flow-2.svg)
+
+My backend toolkit includes Node.js, REST APIs, Prisma and PostgreSQL. The diagram shows an example request path from an API client to a database.
+
+On client projects, I connect WordPress to external services with APIs and webhooks, using JWT authentication, rate limits and input validation.
 
 </details>
 
