@@ -38,3 +38,5 @@ The plugin uses Google OAuth 2.0 to connect to Sheets and encrypts stored creden
 **Backend and infrastructure** · Node.js, REST APIs, WPGraphQL, PostgreSQL, MySQL, Redis, Docker and GitHub Actions.
 
 </details>
+
+<img src="./contributions.svg" width="100%" alt="devnajmus’s GitHub contribution calendar for the past year, including current and longest streaks">
