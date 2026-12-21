@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/devnajmus/devnajmus/main/console-small.svg">
-  <img src="./console.svg" width="100%" alt="Md Najmus Shadat, Senior Full-Stack Developer in Dhaka. 5+ years building WordPress plugins and web apps with PHP, Next.js and Node.js. Currently at 99Creatives.">
+  <source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/devnajmus/devnajmus/main/console-small-fde.svg">
+  <img src="./console-fde.svg" width="100%" alt="Md Najmus Shadat, Senior Full-Stack Developer in Dhaka. Focus on FDE-minded full-stack engineering. 5+ years building WordPress plugins and web apps with PHP, Next.js and Node.js. Currently at 99Creatives.">
 </picture>
 
 <p align="center">
