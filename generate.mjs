@@ -17,44 +17,56 @@ for(const d of days){
  if(d.contributionCount) best=Math.max(best,++streak)
  else if(d!==days.at(-1)) streak=0
 }
-const palette={NONE:'#122116',FIRST_QUARTILE:'#174426',SECOND_QUARTILE:'#19743b',THIRD_QUARTILE:'#00c660',FOURTH_QUARTILE:'#00ff80'}
-const step=800/weeks.length
-const x=i=>+(49+i*step).toFixed(2)
-const label=(a,b,t,anchor='start')=>`<text x="${a}" y="${b}" text-anchor="${anchor}">${t}</text>`
-let body=''
-let previous=-3
-for (const d of days){
- const month=new Date(d.date).toLocaleString('en-US',{month:'short',timeZone:'UTC'})
- if((d.date.endsWith('-01') || (d===days[0] && +d.date.slice(-2)<16)) && d.i-previous>=3){
-  body+=label(x(d.i),65,month)
-  previous=d.i
- }
- assert(Object.hasOwn(palette,d.contributionLevel))
- body+=`<rect x="${x(d.i)}" y="${77+15*d.weekday}" width="12" height="12" rx="2.5" fill="${palette[d.contributionLevel]}"><title>${d.date} · ${d.contributionCount}</title></rect>\n`
+const months = new Map()
+for (const d of days) {
+  const key = d.date.slice(0,7)
+  months.set(key, (months.get(key) || 0) + d.contributionCount)
 }
-const active=weeks.map(w=>w.contributionDays.reduce((s,d)=>s+d.contributionCount,0))
-const peak=Math.max(...active)
-const positions=active.map((n,i)=>n?i:-1).filter(i=>i>=0)
-const stops=positions.filter((_,i)=>i%Math.ceil(positions.length/12)===0)
-const marker=i=>`<g transform="translate(${x(i)+6} 0)">
-<path stroke="#69ffe7" d="M0 80V220" opacity=".68"/><circle cy="80" r="2" fill="#aafff5"/>
-<path fill="#72ffe3" stroke="#00ff90" filter="url(#glow)" d="M-24 230l12-10h24l12 10-12 10h-24Z"/>
-<text y="234" fill="#064137" font-weight="bold" text-anchor="middle">${active[i]}</text></g>`
-const frames=stops.map((i,j)=>`<g opacity="${j?0:1}"><animate attributeName="opacity" calcMode="discrete" values="${stops.map((_,k)=>+(k===j)).join(';')}" dur="${stops.length*1.6}s" repeatCount="indefinite"/>${marker(i)}</g>`).join('')
-writeFileSync('contributions.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="880" height="290" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#88aa90">
-<title>devnajmus · ${total} contributions · ${days[0].date} to ${days.at(-1).date}</title>
-<defs><filter id="glow" x="-50%" y="-70%" width="200%" height="240%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="2" y="2" width="876" height="286" rx="16" fill="#090f0b" stroke="#00eca6" stroke-width="2"/>
-<rect x="5" y="5" width="870" height="280" rx="14" fill="none" stroke="#00ffab" opacity=".3" filter="url(#glow)"/>
-<path stroke="#1c3022" d="M4 47H876"/>
-<g font-size="13"><text x="24" y="30">devnajmus@github ~ % ./contributions.sh --year</text>
-<text x="855" y="30" text-anchor="end" fill="#e0ffe8" font-weight="bold"><tspan fill="#00ff87">${total.toLocaleString('en-US')}</tspan> contributions · streak <tspan fill="#00ff87">${streak}d</tspan> · best <tspan fill="#00ff87">${best}d</tspan></text></g>
-${label(39,102,'Mon','end')}${label(39,132,'Wed','end')}${label(39,162,'Fri','end')}
-${body}
-<path d="M49 230H847" stroke="#20472c" stroke-dasharray="2 5"/>
-${frames}
-${label(49,270,'Weekly contributions')}${label(709,270,'Less')}
-${Object.values(palette).map((c,i)=>`<rect x="${747+i*15}" y="260" width="11" height="11" rx="2" fill="${c}"/>`).join('')}
-${label(827,270,'More')}
+const peak = Math.max(1,...months.values())
+const date = d => new Date(d.date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
+const range = date(days[0])+' – '+date(days.at(-1))
+const txt = (x,y,size,value,color='#192947',weight=500,anchor='start') =>
+  `<text x="${x}" y="${y}" font-size="${size}" fill="${color}" font-weight="${weight}" text-anchor="${anchor}">${value}</text>`
+const bars = [...months].map(([key,count],i)=>{
+  const name = new Date(key+'-01').toLocaleDateString('en-US',{month:'short', timeZone:'UTC'})
+  const x = 277 + (i+.5)*584/months.size
+  const h = count ? 9 + 117*count/peak : 4
+  const color = !count ? '#d7dfeb' : count===peak ? 'url(#violet)' : 'url(#blue)'
+  return `<g transform="translate(${x} 202)">
+    <title>${key} · ${count}</title>
+    <g class="bar" style="animation-delay:${i*65}ms">
+      <rect x="-12" y="${-h}" width="24" height="${h}" rx="${Math.min(h/2,9)}" fill="${color}"/>
+      ${txt(0,-h-9,13,count,count===peak?'#693cda':'#415575',700,'middle')}
+    </g>
+    ${txt(0,24,12,name,'#526685',500,'middle')}
+  </g>`
+}).join('\n')
+writeFileSync('contributions.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="880" height="256" viewBox="0 0 880 256" font-family="Segoe UI,Arial,sans-serif">
+<title>${total} contributions · ${range}. Current streak ${streak}d. Best streak ${best}d.</title>
+<defs>
+  <linearGradient id="paper" x2="1" y2=".4"><stop stop-color="#e4f5ff"/><stop offset=".36" stop-color="#f7faff"/><stop offset="1" stop-color="#f3f1ff"/></linearGradient>
+  <linearGradient id="blue" x2=".15" y2="1"><stop stop-color="#38c7ef"/><stop offset="1" stop-color="#3462e9"/></linearGradient>
+  <linearGradient id="violet" x2=".15" y2="1"><stop stop-color="#b084ff"/><stop offset="1" stop-color="#5b39db"/></linearGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .bar{animation:rise .75s cubic-bezier(.22,.85,.3,1) backwards}
+  @keyframes rise{from{transform:translateY(12px);opacity:0}to{transform:translateY(0);opacity:1}}
+}
+</style>
+<rect x=".5" y=".5" width="879" height="255" rx="22" fill="url(#paper)" stroke="#d9e3f4"/>
+<path d="M252 30V226" stroke="#d2deef"/>
+<g transform="translate(28 28)" fill="url(#blue)"><rect y="8" width="4" height="8" rx="2"/><rect x="7" y="3" width="4" height="13" rx="2"/><rect x="14" width="4" height="16" rx="2"/></g>
+${txt(56,42,15,'GitHub activity','#28497b',650)}
+${txt(26,113,68,total.toLocaleString('en-US'),'#173063',750)}
+${txt(29,139,16,'contributions','#455f82')}
+${txt(29,199,26,streak+'d','#1d5ac5',700)}
+${txt(134,199,26,best+'d','#6841cb',700)}
+${txt(29,221,13,'Current streak','#465d7d')}
+${txt(134,221,13,'Best streak','#465d7d')}
+${txt(287,41,15,'By month','#24395b',650)}
+${txt(849,41,13,range,'#526685',500,'end')}
+<path d="M286 88H851M286 126H851M286 164H851M286 202H851" stroke="#d9e1ef" stroke-dasharray="3 5"/>
+${bars}
 </svg>\n`)
-console.log({total,streak,best,peak,days:days.length})
+console.log({total,streak,best,range,monthly:[...months.values()]})
