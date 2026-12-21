@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="590" viewBox="0 0 570 590" font-family="Consolas, 'Liberation Mono', monospace">
+<defs>
+<linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="360" y2="340"><stop stop-color="#78d5ff"/><stop offset=".42" stop-color="#69ffd7"/><stop offset="1" stop-color="#318dd8"/></linearGradient>
+<linearGradient id="laser"><stop stop-color="#70fce0" stop-opacity="0"/><stop offset=".5" stop-color="#8affdf"/><stop offset="1" stop-color="#70fce0" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#648ca8" opacity=".28"/></pattern>
+</defs>
+<style>
+@keyframes scan{0%,100%{transform:translateY(4px);opacity:0}12%,88%{opacity:.72}50%{transform:translateY(371px)}}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes cursor{50%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){.beam{animation:scan 8s ease-in-out infinite}.art{animation:float 6s ease-in-out infinite}.cursor{animation:cursor 1.5s steps(1) infinite}}
+</style>
+<rect x="1" y="1" width="568" height="588" rx="17" fill="#0a121a" stroke="#294453" stroke-width="2"/>
+<path d="M1 57H569" stroke="#273844"/>
+<circle cx="28" cy="29" r="6" fill="#fc847c"/><circle cx="50" cy="29" r="6" fill="#ffc668"/><circle cx="72" cy="29" r="6" fill="#65deb4"/>
+<text x="105" y="36" font-size="19" fill="#9aaebc" >devnajmus ~/profile</text>
+<text x="540" y="36" font-size="18" fill="#66f0ca" text-anchor="end">UTC+06</text>
+<g transform="translate(399 74) scale(.30)">
+<rect y="-24" width="434" height="404" rx="12" fill="url(#grid)"/>
+<g class="art" xml:space="preserve" font-family="'Courier New',monospace" font-weight="bold"><text x="0" y="0" font-size="9.6" fill="url(#light)" >                                                                          </text>
+<text x="0" y="10" font-size="9.6" fill="url(#light)" >                              x=======*****=                              </text>
+<text x="0" y="20" font-size="9.6" fill="url(#light)" >                           =$$######%%%%%%%#$=-                           </text>
+<text x="0" y="30" font-size="9.6" fill="url(#light)" >                         =$$#####%%%%%%%%%%%%#$=-                         </text>
+<text x="0" y="40" font-size="9.6" fill="url(#light)" >                       x*$$#$$#######%%%%@@@%#%#$*-                       </text>
+<text x="0" y="50" font-size="9.6" fill="url(#light)" >                      x*$$$$$$***$$$$$$%%%%%@@%%#**-                      </text>
+<text x="0" y="60" font-size="9.6" fill="url(#light)" >                     +*$$$$$***=xxxx==$$#%%%%%@%%#*=-                     </text>
+<text x="0" y="70" font-size="9.6" fill="url(#light)" >                    +*$$$$$===x+-;...:+=$##%%%%%@%#$=;                    </text>
+<text x="0" y="80" font-size="9.6" fill="url(#light)" >                    x*$$*$==x+-;..      +=$#%@%%%#$*x;                    </text>
+<text x="0" y="90" font-size="9.6" fill="url(#light)" >                   +*$$$**=x+-..          x$##@%%#%#$=;                   </text>
+<text x="0" y="100" font-size="9.6" fill="url(#light)" >                   x**$***=x+;.            $%%@%%%#$*x;                   </text>
+<text x="0" y="110" font-size="9.6" fill="url(#light)" >                  +*$$$**=x+-:.            x$##@%%#$#$=;                  </text>
+<text x="0" y="120" font-size="9.6" fill="url(#light)" >                  x*$$***=x+;.****=========x$%%@%%%#$*x;                  </text>
+<text x="0" y="130" font-size="9.6" fill="url(#light)" >                  x*$$$*****#%%##$$$$$$$$$$$x$###%%#$*x;                  </text>
+<text x="0" y="140" font-size="9.6" fill="url(#light)" >                  x**%%%%%####%%#####$$**$$$*$%%%%%#$*x;                  </text>
+<text x="0" y="150" font-size="9.6" fill="url(#light)" >                $%@%%%#@%%####$#$**********==$%%%%%#$*x;+:                </text>
+<text x="0" y="160" font-size="9.6" fill="url(#light)" >              $%@@@@%%%%%%####$$*=***==xx==$*%@%##$$**x;x=+:              </text>
+<text x="0" y="170" font-size="9.6" fill="url(#light)" >            $%@@@@@%%%####$***=*=x-+++++++**$#%%%#$$*xx;*=x*x+:           </text>
+<text x="0" y="180" font-size="9.6" fill="url(#light)" >          $%@@@@@%%###$$$$*xxxxx+;.:....+xx*#####$$$*x-.=x$*=x-:          </text>
+<text x="0" y="190" font-size="9.6" fill="url(#light)" >        $%@@@@@%%%##$$*xxx+-.::.          .*#%%##$*=x-;**=*=x=*x+:        </text>
+<text x="0" y="200" font-size="9.6" fill="url(#light)" >       $%@@@@%%%#$$$*=+-..#$**x;          =##%%%$$*=x-.==***=$*=x-:       </text>
+<text x="0" y="210" font-size="9.6" fill="url(#light)" >      *%@@@%%%%#$*==x-.#####$*=+.        =###%$$$*=x;;+-==****$*=x+:      </text>
+<text x="0" y="220" font-size="9.6" fill="url(#light)" >     *%@%@%%%##$*=+.-=$##%##$**x;        *###%#$$*=x-..x===$$**$*=x-.     </text>
+<text x="0" y="230" font-size="9.6" fill="url(#light)" >     $%%%%%%#$*=x-.  +*$##%%#$#$*=;    =$#####$$*=+;.  :-+=$$$$$*==+.     </text>
+<text x="0" y="240" font-size="9.6" fill="url(#light)" >    *%%%%%%#$*=+.     +*$###%####*=;  =$#$##$$**=-;.     -x*$$$#$*=x-.    </text>
+<text x="0" y="250" font-size="9.6" fill="url(#light)" >    $#%%##$$*x-;       +*####%%%##$=-x$$###$$**=-;.       =*$###$$*x-.    </text>
+<text x="0" y="260" font-size="9.6" fill="url(#light)" >    $#%###$$*x-.        +*##%#%%%#%#$=-###$**=x-;.        -=$##$#$*x+.    </text>
+<text x="0" y="270" font-size="9.6" fill="url(#light)" >    *$###$*=+-.:         +*$%%%%%%%#%#$=-***=x-:.         =$####$$*=+.    </text>
+<text x="0" y="280" font-size="9.6" fill="url(#light)" >    *$$#$$*=x-+:          +*$%%%%%@@%#%#$*==x-:.          *#####$*=x-:    </text>
+<text x="0" y="290" font-size="9.6" fill="url(#light)" >    +*$$$$*=x=++x;+       xx*$$%%%%%@@%%#%#$*$$*       ***%%####$==+;.    </text>
+<text x="0" y="300" font-size="9.6" fill="url(#light)" >     -x==x**=+=+=+*=+:xx*$$*-=$$#%%%%%%@@%%#%%%%$*$$$%%%%%##%#$$*==+:     </text>
+<text x="0" y="310" font-size="9.6" fill="url(#light)" >     +*$$$**=x+xx*==x-***$$$$$+=$###%%%%%%#@@@@%#$%%###@%%#$$$**==+;.     </text>
+<text x="0" y="320" font-size="9.6" fill="url(#light)" >      -xxxx**=x+====x***$$***$$*+=$####@%%%%%%%#@@@%%%%%%%#$$$*=++-.      </text>
+<text x="0" y="330" font-size="9.6" fill="url(#light)" >       ;xxxxx+==xx*=**===***=====x+=**#######%%%%%%#######$*===x-;.       </text>
+<text x="0" y="340" font-size="9.6" fill="url(#light)" >         ;+xx+++;=xxxxxx====x+-++-;..+=***=########$$$$$$$*x-++;.         </text>
+<text x="0" y="350" font-size="9.6" fill="url(#light)" >            ...+++-----------;....      ;;;=**=========xxx+-..            </text>
+<text x="0" y="360" font-size="9.6" fill="url(#light)" >                .............                ;;;;;;;;;;;:.                </text>
+<text x="0" y="370" font-size="9.6" fill="url(#light)" >                                                                          </text>
+<text x="0" y="380" font-size="9.6" fill="url(#light)" >                                                                          </text></g>
+<g class="beam"><rect width="433" height="2" fill="url(#laser)"/><rect y="-4" width="433" height="10" opacity=".11" fill="url(#laser)"/></g>
+</g>
+
+<text x="30" y="107" font-size="20" fill="#66f0ca" >$ whoami</text><rect class="cursor" x="135" y="90" width="10" height="20" fill="#66f0ca"/>
+<text x="30" y="156" font-size="33" fill="#e9f2f4" font-family="Arial, sans-serif" font-weight="bold">Md Najmus Shadat</text>
+<text x="30" y="208" font-size="25" fill="#74c5ff" >Senior Full-Stack Developer</text>
+<g transform="translate(0 26)">
+<text x="30" y="241" font-size="21" fill="#9aaebc" >Focus</text><text x="540" y="241" font-size="21" fill="#e9f2f4" text-anchor="end">WordPress plugins</text><text x="30" y="276" font-size="21" fill="#9aaebc" >Stack</text><text x="540" y="276" font-size="21" fill="#e9f2f4" text-anchor="end">PHP · Next.js · Node.js</text><text x="30" y="311" font-size="21" fill="#9aaebc" >Based in</text><text x="540" y="311" font-size="21" fill="#e9f2f4" text-anchor="end">Dhaka, Bangladesh</text><text x="30" y="346" font-size="21" fill="#9aaebc" >Experience</text><text x="540" y="346" font-size="21" fill="#e9f2f4" text-anchor="end">5+ years</text><text x="30" y="423" font-size="21" fill="#9aaebc" >2024 – Present</text><text x="540" y="423" font-size="21" fill="#e9f2f4" text-anchor="end">99Creatives</text><text x="30" y="458" font-size="21" fill="#9aaebc" >2022 – 2024</text><text x="540" y="458" font-size="21" fill="#e9f2f4" text-anchor="end">WebCartisan</text><text x="30" y="493" font-size="21" fill="#9aaebc" >2020 – 2022</text><text x="540" y="493" font-size="21" fill="#e9f2f4" text-anchor="end">It Way BD</text>
+<path d="M30 367H540" stroke="#293d49"/>
+<text x="30" y="393" font-size="16" fill="#66f0ca" letter-spacing="2" font-weight="bold">WORK HISTORY</text>
+</g></svg>
