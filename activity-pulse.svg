@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" font-family="Segoe UI,Arial,sans-serif">
-<title>110 contributions · 21 Dec 2025 – 21 Dec 2026. Current streak 1d. Best streak 3d.</title>
+<title>110 contributions · 21 Dec 2025 – 22 Dec 2026. Current streak 1d. Best streak 3d.</title>
 <defs>
   <linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#162e51"/><stop offset=".5" stop-color="#101831"/><stop offset="1" stop-color="#211c48"/></linearGradient>
   <linearGradient id="ice" x2=".12" y2="1"><stop stop-color="#62ffe1"/><stop offset=".48" stop-color="#40b9ff"/><stop offset="1" stop-color="#7365ff"/></linearGradient>
@@ -28,7 +28,7 @@
 <text x="30" y="193" font-size="13" fill="#b5c5e5" font-weight="500" text-anchor="start">Current streak</text>
 <text x="151" y="193" font-size="13" fill="#b5c5e5" font-weight="500" text-anchor="start">Best streak</text>
 <text x="303" y="42" font-size="18" fill="#f5f8ff" font-weight="650" text-anchor="start">Monthly contributions</text>
-<text x="865" y="42" font-size="13" fill="#b5c5e5" font-weight="500" text-anchor="end">21 Dec 2025 – 21 Dec 2026</text>
+<text x="865" y="42" font-size="13" fill="#b5c5e5" font-weight="500" text-anchor="end">21 Dec 2025 – 22 Dec 2026</text>
 <path d="M304 97H866M304 155H866M304 213H866" stroke="#98aed7" opacity=".22" stroke-dasharray="3 6"/>
 <g transform="translate(315.38461538461536 213)">
   <title>2025-12 · 0</title>
